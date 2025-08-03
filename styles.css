@@ -1,0 +1,57 @@
+html { background: #111; }
+body { 
+    background: floralwhite;
+    color: dodgerblue
+    width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    {images}
+    <img src="pexels-heyho-7045943.jpg"> Will be used as my welcoming photo on the homepage. This is the photo that stands out the most.
+    <img src="pexels-anastasia-shuraeva-8466160.jpg"> This photo will be used on the contact page. It's a kid haivng fun in a cool artsy room. 
+    <img src="pexels-dwanghong-17495866.jpg"> This picture will be used on the second page. I love the orange accents, since most of my hierarchies will highlight orange.
+    
+    .fascinate-regular {
+  font-family: "Fascinate", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+  src: url(https://fonts.google.com/specimen/Fascinate?query=fascinate)]
+
+  /* style.css */
+    table {
+        width: 100%;
+        border-collapse: collapse; /* Collapses borders between cells */
+        margin-top: 20px;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f2f2f2;
+        color: #333;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f9f9; /* Striped rows */
+    }
+
+    tr:hover {
+        background-color: #f1f1f1; /* Hover effect on rows */
+    }
+h1 { color
+ }
+My first choice were primary colors. They didn't pass on the color checker. So then I decided to redo my iniatial site. The colors were originally orange and blue.
+I figured these colors popped. They were more so boyish colors, but the shapes were kind of girly.The orange and blue didn't pass. So I changed the orange to white.
+On my site I have orange underlines to show hierarchy. Also the shapes show that as well. My intention is to make it kid friendly because that's what my site is about.
+h2 { 
+
+}
+I changed my entire site to a site I breiefly worked on a few months ago. It allows me to ecxtend my trail on squarespace. I didnt do much with the site. I do like the 
+elements I used here. This site is more kid friendly than the one prior. I did go in and add my codes. My site is password protected. The pw is Webdesign. 
+h3 { 
+
+}
